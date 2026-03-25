@@ -1,0 +1,14 @@
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\bin\Debug\net8.0\EmployeeProject_3.exe
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\bin\Debug\net8.0\EmployeeProject_3.deps.json
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\bin\Debug\net8.0\EmployeeProject_3.runtimeconfig.json
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\bin\Debug\net8.0\EmployeeProject_3.dll
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\bin\Debug\net8.0\EmployeeProject_3.pdb
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.AssemblyInfoInputs.cache
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.AssemblyInfo.cs
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.csproj.CoreCompileInputs.cache
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.dll
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\refint\EmployeeProject_3.dll
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.pdb
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\EmployeeProject_3.genruntimeconfig.cache
+C:\Users\DeluR\source\repos\EmployeeProject_3\EmployeeProject_3\obj\Debug\net8.0\ref\EmployeeProject_3.dll
